@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15rem;
+  justify-content: space-evenly;
+}
+nav a {
+  text-decoration: none;
+  text-transform: capitalize;
+  font-weight: bold;
+  color: black;
+}
+header {
+  display: flex;
+  background-color: whitesmoke;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  padding: 30px;
+  justify-content: space-between;
+}
+nav {
+  padding: 10px;
+}
+nav a:hover {
+  /* background-color: whitesmoke; */
+  color: rgb(131, 131, 243);
+  border-radius: 20px;
+  transition: 0.9s ease-in-out;
+  text-align: center;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 70vh;
+  gap: 2rem;
+  color: white;
+  background-color: rgb(42, 42, 88);
+  justify-content: center;
+}
+.headerContainer h1 {
+  font-size: 65px;
+}
+.headerContainer p {
+  font-size: 18px;
+}
+.headerContainer a {
+  text-transform: capitalize;
+  font-size: 24px;
+  text-decoration: none;
+  color: rgb(131, 131, 243);
+  border: 1px solid rgb(131, 131, 243);
+  padding: 20px;
+  border-radius: 10px;
+}
+.headerContainer a:hover {
+  text-transform: capitalize;
+  font-size: 24px;
+  transition: 3s ease;
+  text-decoration: none;
+  color: white;
+  background-color: rgb(131, 131, 243);
+  padding: 20px;
+  border-radius: 10px;
+}
+.sub-dropdown {
+  display: none;
+}
+.dropdown:hover .sub-dropdown {
+  display: flex;
+  position: absolute;
+  font-size: 20px;
+  animation: animate 1s ease-in-out;
+  flex-direction: column;
+  list-style: none;
+  align-items: flex-start;
+  background-color: rgb(42, 42, 88);
+}
+.doc {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  gap: 20px;
+  text-transform: capitalize;
+}
+.doc h4 {
+  font-size: 22px;
+}
+.doc a:hover {
+  color: white;
+  text-decoration: underline;
+}
+.row {
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-around;
+  margin-top: 40px;
+}
+footer p {
+  text-align: center;
+  margin-top: 20px;
+  animation: slide 2s ease-in-out;
+}
+footer {
+  background-color: rgb(42, 42, 88);
+  display: flex;
+  margin-top: 10rem;
+  /* position: fixed; */
+  flex-direction: column;
+}
+.sideBar p {
+  text-transform: capitalize;
+  font-size: 14px;
+  background-color: black;
+  color: white;
+  width: 50%;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+}
+.doc a {
+  animation: slide 3s ease-in-out;
+}
+.sideBar h1 {
+  text-transform: capitalize;
+  font-size: 35px;
+}
+.sideBar {
+  display: flex;
+  /* align-items: center; */
+  flex-direction: column;
+  gap: 20px;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 2fr);
+}
+@keyframes animate {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: translateY(0px);
+  }
+}
+@keyframes slide {
+  from {
+    transform: translateX(-100rem);
+  }
+  to {
+    transform: translateX(0px);
+  }
+}
+
+.vite {
+  text-align: center;
+}
+.vite h1 {
+  font-size: 3rem;
+  text-transform: capitalize;
+  color: rgb(223, 26, 164);
+  letter-spacing: 0.2rem;
+  margin-top: 30px;
+  text-shadow: 5px 5px 7px black;
+}
